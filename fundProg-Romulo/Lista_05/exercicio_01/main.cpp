@@ -23,7 +23,7 @@ int main() {
         {
         if (numero % 2 == 0)
             {
-            cout << "Numero PAR" << endl;
+            cout << "Número PAR" << endl;
             }
         else {
             cout << "Numero IMPAR" << endl;
